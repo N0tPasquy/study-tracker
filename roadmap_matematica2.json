@@ -1,8 +1,8 @@
 {
   "blocks": [
     {
-      "completed": true,
-      "completed_at": "2026-11-27",
+      "completed": false,
+      "completed_at": "",
       "current_segment_index": 2,
       "id": 1,
       "last_note": "Fare eserczi sui limiti",
